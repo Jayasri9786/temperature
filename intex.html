@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Temperature Converter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Background -->
+  <div class="page-bg"></div>
+
+  <div class="container">
+    <!-- Header -->
+    <header class="site-header">
+      <h1>🌡 Temperature Converter</h1>
+      <p class="tagline">Easily convert between Celsius, Fahrenheit, and Kelvin</p>
+    </header>
+
+    <!-- Main Layout -->
+    <div class="main-grid">
+      <!-- Converter Card -->
+      <div class="card converter">
+        <h2>Convert Temperature</h2>
+
+        <div class="field">
+          <input type="number" id="temperature" placeholder="Enter value">
+        </div>
+
+        <div class="row">
+          <div class="half">
+            <label class="sr-only" for="fromUnit">From</label>
+            <select id="fromUnit">
+              <option value="C">Celsius</option>
+              <option value="F">Fahrenheit</option>
+              <option value="K">Kelvin</option>
+            </select>
+          </div>
+          <div class="half">
+            <label class="sr-only" for="toUnit">To</label>
+            <select id="toUnit">
+              <option value="C">Celsius</option>
+              <option value="F">Fahrenheit</option>
+              <option value="K">Kelvin</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="controls">
+          <button class="btn primary" id="convertBtn">Convert</button>
+          <button class="btn ghost" id="clearBtn">Clear</button>
+        </div>
+
+        <!-- Result -->
+        <div class="result" id="resultBox" style="display:none;">
+          <div class="result-label">Converted Value</div>
+          <div class="result-value" id="resultValue">0</div>
+          <div class="result-info" id="resultInfo"></div>
+        </div>
+      </div>
+
+      <!-- History Card -->
+      <div class="card history">
+        <h3>History</h3>
+        <div class="history-list" id="historyList">
+          <div class="muted">No conversions yet</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    © 2025 Temperature Converter
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
